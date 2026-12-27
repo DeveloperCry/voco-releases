@@ -1,13 +1,13 @@
 {
-    "version": "1.4.1",
+    "version": "1.4.3",
     "notes": {
-        "zh": "",
+        "zh": "更新检查按语言分流国内 COS / 海外 GitHub，并修复手动检查更新",
         "en": ""
     },
     "min_supported": "1.2.0",
     "download": {
-        "global": "https://github.com/DeveloperCry/voco-releases/releases/download/v1.4.1/Voco-Setup-1.4.1.exe",
-        "cn": "https://voco-1257001659.cos.ap-guangzhou.myqcloud.com/Voco-Setup-1.4.1.exe"
+        "global": "https://github.com/DeveloperCry/voco-releases/releases/download/v1.4.3/Voco-Setup-1.4.3.exe",
+        "cn": "https://voco-1257001659.cos.ap-guangzhou.myqcloud.com/Voco-Setup-1.4.3.exe"
     },
-    "sha256": "f2445ef7b4e6028b9c64801724926cb34162442ef5a661119749eb82a2e5e664"
+    "sha256": "ef29612b2fbf3725a5a8af153c2a58bd0856d6baae3424ab95d33becd9d30fa6"
 }
